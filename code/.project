@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>Flood Mines</name>
+	<comment></comment>
+	<projects>
+	</projects>
+	<buildSpec>
+		<buildCommand>
+			<name>org.eclipse.xtext.ui.shared.xtextBuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+	<natures>
+		<nature>org.eclipse.xtext.ui.shared.xtextNature</nature>
+		<nature>gama.ui.application.gamaNature</nature>
+	</natures>
+	<linkedResources>
+		<link>
+			<name>external/FloodCiotat_02_06_21.gaml</name>
+			<type>1</type>
+			<location>C:/Applications/Gama.app/Contents/MacOS/C::/Users/admin_ptaillandie/Downloads/FloodCiotat_02_06_21.gaml</location>
+		</link>
+		<link>
+			<name>external/xapi_meta</name>
+			<type>1</type>
+			<locationURI>CACHE_LOC/overpass.openstreetmap.ru+_++_+cgi+_+xapi_meta</locationURI>
+		</link>
+	</linkedResources>
+</projectDescription>

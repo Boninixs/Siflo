@@ -1,0 +1,51 @@
+abstract: "SiFlo is an ABM dedicated to simulate flood events in urban areas. It considers\
+  \ the water flowing and the reaction of the inhabitants. The inhabitants would be\
+  \ able to perform different actions regarding the flood: protection (protect their\
+  \ house, their equipment and furniture\u2026), evacuation (considering traffic model),\
+  \ get and give information (considering imperfect knowledge), etc. A special care\
+  \ was taken to model the inhabitant behavior: the inhabitants should be able to\
+  \ build complex reasoning, to have emotions, to follow or not instructions, to have\
+  \ incomplete knowledge about the flood, to interfere with other inhabitants, to\
+  \ find their way on the road network. The model integrates the closure of roads\
+  \ and the danger a flooded road can represent. Furthermore, it considers the state\
+  \ of the infrastructures and notably protection infrastructures as dyke. Then, it\
+  \ allows to simulate a dyke breaking.\nThe model intends to be generic and flexible\
+  \ whereas provide a fine geographic description of the case study. In this perspective,\
+  \ the model is able to directly import GIS data to reproduce any territory. The\
+  \ following sections expose the main elements of the model.\n"
+authors:
+- affiliation: National Research Institute for Agriculture, Food and Environment
+  email: franck.taillandier@u-bordeaux1.fr
+  family-names: Taillandier
+  given-names: Franck
+- affiliation: National Research Institute for Agriculture, Food and Environment
+  email: pascal.dimaiolo@inrae.fr
+  family-names: Di Maiolo
+  given-names: Pascal
+- affiliation: INRA
+  email: patrick.taillandier@gmail.com
+  family-names: Taillandier
+  given-names: Patrick
+- affiliation: "Universit\xE9 de Lorraine"
+  email: rasool.mehdizadeh@univ-lorraine.fr
+  family-names: Mehdizadeh
+  given-names: Rasool
+cff-version: 1.2.0
+date-released: '2021-07-29'
+identifiers:
+- type: url
+  value: https://www.comses.net/codebases/3f2fe713-d7c0-47c8-876e-f5ebaabe5bc1/releases/1.0.0/
+keywords:
+- BDI
+- bdi architecture
+- flood risk
+- GAMA
+- GAMA
+- GAMA
+license: GPL-3.0
+message: If you use this software, please cite it using the metadata from this file.
+title: "SiFlo: An Agent-based Model to simulate inhabitants\u2019 behavior during\
+  \ a flood event"
+type: software
+url: https://www.comses.net/codebases/3f2fe713-d7c0-47c8-876e-f5ebaabe5bc1/releases/1.0.0/
+version: 1.0.0
